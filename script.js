@@ -225,7 +225,7 @@ const yesMessages = [
     "Are you prepared? Almost there! 😳",
     "This is the true final test! 🤭",
     "OMG… you’re unstoppable 😱",
-    "DIDNT THINK YOU WOULD GET THIS FAR THO",
+     "DIDNT THINK YOU WOULD GET THIS FAR THO",
     "Can you feel the suspense building? 😳",
     "Almost there… keep going! 🥺",
     "Your determination is unmatched! 💖",
@@ -286,8 +286,8 @@ yesBtn.addEventListener("click", () => {
                 setTimeout(() => {
                     tinyNote.style.display = "none";
                 }, 500);
-            }, 1000);
-        }, 1000);
+            }, 5000);
+        }, 5000);
 
         const partyContainer = document.getElementById("giraffe-party");
         for (let i = 0; i < 20; i++) {
