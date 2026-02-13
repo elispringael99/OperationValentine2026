@@ -248,6 +248,7 @@ const yesMessages = [
     "...........Anyways........",
     ".......................",
     "WANT TO BE MY VALENTINE????? 🥺🥺🥺🥺🥺🥺🥺🥺"
+
 ];
 let yesIndex = 0;
 
@@ -285,9 +286,9 @@ yesBtn.addEventListener("click", () => {
                 tinyNote.classList.add("fade-out");
                 setTimeout(() => {
                     tinyNote.style.display = "none";
-                }, 500);
+                }, 5000);
             }, 5000);
-        }, 5000);
+        }, 3000);
 
         const partyContainer = document.getElementById("giraffe-party");
         for (let i = 0; i < 20; i++) {
