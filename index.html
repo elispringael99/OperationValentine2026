@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Valentine Letter</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Aldrich&family=Pixelify+Sans:wght@400..700&display=swap"
+      rel="stylesheet"
+    />
+    <title>Document</title>
+  </head>
+  <body>
+    <!-- Envelope Screen -->
+    <div id="envelope-container">
+      <img src="envelope.png" alt="Envelope" id="envelope" />
+      <p>A letter for my lovely fiancée</p>
+    </div>
+
+    <!-- Letter Screen -->
+    <div id="letter-container">
+        
+        <div class="letter-window">
+
+            <img id="giraffe-img" src="" alt="Shocked giraffe" />
+
+            <h1 id="letter-title">Hi Sharmeen, will you be my Valentine? 🥺✨</h1>
+
+            <img src="giraffe.gif" class="cat" id="letter-cat" />
+
+            <div class="buttons" id="letter-buttons">
+            <img src="yes.png" class="btn yes-btn" alt="Yes" />
+            <div class="no-wrapper">
+                <img src="no.png" class="btn no-btn" alt="No" />
+            </div>
+            </div>
+
+           <p id="final-text" class="final-text" style="display: none">
+            <strong>Valentine Date:</strong><br>
+            Tomorrow, miles apart, but side by side on screen!<br>
+            <span class="romantic-line">
+                Different places, same screen, same heart.
+            </span><br>
+            <span class="tiny-note">
+                btw… I really like talking with you and enjoy every time we spend time together, also really like you!!!!
+            </span>
+            </p>
+
+        </div>
+        
+    </div>
+
+    <!-- Party layer -->
+    <div id="giraffe-party"></div>
+    <audio id="bg-music" src="songs/lovehappy.mp3" loop></audio>
+    <audio id="victory-music" src="songs/songs.mp3" loop></audio>
+    <script src="script.js"></script>
+  </body>
+</html>
